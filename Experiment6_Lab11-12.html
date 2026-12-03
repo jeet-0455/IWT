@@ -1,0 +1,146 @@
+<html>
+<head>
+    <title>College Student Registration Portal</title>
+</head>
+<body>
+    <table border="1" width="100%" cellspacing="0" cellpadding="6">
+        <tr>
+            <td align="center">
+                <h2>COLLEGE STUDENT REGISTRATION PORTAL (ACADEMIC SESSION)</h2>
+                <p>Please fill out all sections accurately to complete your official university enrollment.</p>
+            </td>
+        </tr>
+         <td>
+                <form>
+                    <table width="100%" cellspacing="3" cellpadding="3">
+                        <!-- Section Header -->
+                        <tr>
+                            <td colspan="4"><h3>1. Personal Information</h3></td>
+                        </tr>
+                         <tr>
+                            <td width="20%"><label for="firstname">First Name:</label></td>
+                            <td width="30%"><input type="text" id="firstname" name="firstname" size="25" placeholder="First name"></td>
+                            <td width="20%"><label for="lastname">Last Name:</label></td>
+                            <td width="30%"><input type="text" id="lastname" name="lastname" size="25" placeholder="Last name"></td>
+                        </tr>
+                         <tr>
+                            <td><label for="fathername">Father's Name:</label></td>
+                            <td><input type="text" id="fathername" name="fathername" size="25" placeholder="Father's name"></td>
+                            <td><label for="mothername">Mother's Name:</label></td>
+                            <td><input type="text" id="mothername" name="mothername" size="25" placeholder="Mother's name"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Email Address:</label></td>
+                            <td><input type="text" id="email" name="email" size="25" placeholder="student@college.edu"></td>
+                            <td><label for="phone">Phone Number:</label></td>
+                            <td><input type="text" id="phone" name="phone" size="25" placeholder="+91 XXXXX XXXXX"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="password">Create Password:</label></td>
+                            <td><input type="password" id="password" name="password" size="25"></td>
+                            <td><label for="dob">Date of Birth:</label></td>
+                            <td><input type="text" id="dob" name="dob" value="DD/MM/YYYY" size="25"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Gender:</label></td>
+                            <td colspan="3">
+                                <input type="radio" id="male" name="gender" value="male">
+                                <label for="male">Male</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="radio" id="female" name="gender" value="female">
+                                <label for="female">Female</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="radio" id="other" name="gender" value="other">
+                                <label for="other">Other</label>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td colspan="4"><h3>2. Academic Details</h3></td>
+                        </tr>
+                        <tr>
+                            <tr>
+                            <td><label for="branch">Department:</label></td>
+                            <td colspan="3">
+                                <select id="branch" name="branch">
+                                    <option value="cse">Computer Science and Engineering</option>
+                                    <option value="ece">Electronics and Communication Engineering</option>
+                                    <option value="me">Mechanical Engineering</option>
+                                    <option value="ce">Civil Engineering</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="enroll">Application ID:</label></td>
+                            <td><input type="text" id="enroll" name="enroll" size="25" placeholder="e.g. CUG2026XXX"></td>
+                            <td><label for="percentage">Class 12th %:</label></td>
+                            <td><input type="text" id="percentage" name="percentage" size="25" placeholder="e.g. 95%"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Electives:</label></td>
+                            <td colspan="3">
+                                <input type="checkbox" id="sub1" name="subject" value="cybersecurity">
+                                <label for="sub1">Cybersecurity & Ethical Hacking</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="checkbox" id="sub2" name="subject" value="ai">
+                                <label for="sub2">Artificial Intelligence & ML</label><br>
+                                <input type="checkbox" id="sub3" name="subject" value="quantum">
+                                <label for="sub3">Quantum Cryptography</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="checkbox" id="sub4" name="subject" value="webdev">
+                                <label for="sub4">Advanced Web Development</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="4"><h3>3. Address & Communication</h3></td>
+                        </tr>
+                        <tr>
+                            <td><label for="address">Permanent Address:</label></td>
+                            <td colspan="3">
+                                <textarea id="address" name="address" rows="6" cols="60" placeholder="Enter house no, street, city, state, pincode..."></textarea>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td><label for="guardian">Guardian Name:</label></td>
+                            <td><input type="text" id="guardian" name="guardian" size="25" placeholder="Parent/Guardian name"></td>
+                            <td><label for="emergency">Emergency Phone:</label></td>
+                            <td><input type="text" id="emergency" name="emergency" size="25" placeholder="Guardian phone number"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="hostel">Hostel Required:</label></td>
+                            <td colspan="3">
+                                <input type="radio" id="hyes" name="hostel" value="yes">
+                                <label for="hyes">Yes</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="radio" id="hno" name="hostel" value="no">
+                                <label for="hno">No (Day Scholar)</label>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td colspan="4"><h3>4. Declaration & Submission</h3></td>
+                        </tr>
+                        <tr>
+                            <td colspan="4">
+                                <input type="checkbox" id="declare" name="declare" value="accepted">
+                                <label for="declare">I hereby declare that all the information provided above is true and correct to the best of my knowledge.</label>
+                            </td>
+                        </tr>
+                         <tr>
+                            <td><label for="signdate">Date of Submission:</label></td>
+                            <td><input type="text" id="signdate" name="signdate" value="DD/MM/YYYY" size="20"></td>
+                            <td><label for="signtype">Applicant Signature:</label></td>
+                            <td><input type="text" id="signtype" name="signtype" size="25" placeholder="Type full name as signature"></td>
+                        </tr>
+                        <tr>
+                            <td colspan="4" align="center">
+                                <br>
+                                <button type="submit">Submit Application</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <button type="reset">Clear Form</button>
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+
+    <footer>
+         <p align="center">&copy; CHITKARA STUDENT REGISTRATION PORTAL. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+

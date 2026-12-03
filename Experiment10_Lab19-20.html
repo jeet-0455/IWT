@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Advanced Accessible Student Portal implementing Lab 19-20 inclusive design standards.">
+    <title>Inclusive Student Portal & Accessibility Hub</title>
+</head>
+<body>
+    <table border="1" width="100%" cellspacing="0" cellpadding="5">
+
+        <tr>
+            <td align="center">
+                <header>
+                    <h1>INCLUSIVE CAMPUS STUDENT PORTAL</h1>
+                    <p><b>Advanced Accessibility, Meaningful Labels, Image Alt Text, and Keyboard-Friendly Navigation</b></p>
+                </header>
+                <nav>
+                    <p>
+                        <a href="#overview">1. Accessibility Overview</a> | 
+                        <a href="#portal">2. Accessible Service Form</a> | 
+                        <a href="#multimedia">3. Media & Alt Text</a> | 
+                        <a href="#guidelines">4. Compliance Standards</a>
+                    </p>
+                </nav>
+            </td>
+        </tr>
+
+      
+        <tr>
+            <td>
+                <main>
+              
+                    <section id="overview">
+                        <h2>1. Universal Usability & Accessibility Standards</h2>
+                        <p>This final project iteration ensures that individuals with visual, auditory, motor, or cognitive impairments can navigate, understand, and interact with the campus portal seamlessly.</p>
+                    </section>
+
+                    <section id="portal">
+                        <h2>2. Accessible Student Request Portal</h2>
+                        <form>
+                            <table width="100%" cellspacing="3" cellpadding="3" border="0">
+                                <tr>
+                                    <td width="22%"><label for="fullname">Full Legal Name:</label></td>
+                                    <td width="28%"><input type="text" id="fullname" name="fullname" size="22" required  placeholder="Enter full name"></td>
+                                    <td width="22%"><label for="univmail">University Email:</label></td>
+                                    <td width="28%"><input type="email" id="univmail" name="univmail" size="22" required  placeholder="student@university.edu"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="accessibility_need">Special Assistance:</label></td>
+                                    <td>
+                                        <select id="accessibility_need" name="accessibility_need" required>
+                                            <option value="">-- Select Accommodation --</option>
+                                            <option value="screenreader">Screen Reader Compatible Layout</option>
+                                            <option value="keyboard">Full Keyboard Navigation Support</option>
+                                            <option value="standard">Standard Standardized Access</option>
+                                        </select>
+                                    </td>
+                                    <td><label for="contactno">Phone Number:</label></td>
+                                    <td><input type="text" id="contactno" name="contactno" size="22" required pattern="[0-9]{10}" title="10-digit mobile number" placeholder="10 digits"></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Portal Usability Rating:</label></td>
+                                    <td colspan="3">
+                                        <input type="radio" id="r1" name="usability" value="high" required><label for="r1">Highly Accessible</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                        <input type="radio" id="r2" name="usability" value="adequate"><label for="r2">Adequate</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                        <input type="radio" id="r3" name="usability" value="needs_work"><label for="r3">Needs Improvement</label>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                    </section>
+
+                    <section id="multimedia">
+                        <h2>3. Alternative Text & Media Accessibility</h2>
+                        <article>
+                            <h3>Campus Inclusion Banner</h3>
+                            <p>Below is a representation of descriptive alternative text embedded for screen readers:</p>
+                            <p><img src="campus_accessibility_badge.png" alt="Official University Accessibility and Universal Design Compliance Badge"></p>
+                        </article>
+                    </section>
+
+           
+                    <section id="guidelines">
+                        <h2>4. Accessibility Feature Checklist</h2>
+                        <table width="100%" cellspacing="2" cellpadding="3" border="1">
+                            <tr>
+                                <th width="35%">Accessibility Feature</th>
+                                <th>Implementation Protocol</th>
+                            </tr>
+                            <tr>
+                                <td align="center">Meaningful Labels</td>
+                                <td>Every form control is explicitly bound using matching <code>label for="..."</code> attributes.</td>
+                            </tr>
+                            <tr>
+                                <td align="center">Keyboard-Friendly Navigation</td>
+                                <td>Logical tab stops and explicit <code>accesskey</code> attributes enable complete mouse-free operation.</td>
+                            </tr>
+                        </table>
+                    </section>
+
+                    <aside>
+                        <p><b>Universal Design Notice:</b> Continuous audits ensure compliance with international accessibility standards to support a broader demographic of users.</p>
+                    </aside>
+                </main>
+            </td>
+        </tr>
+
+ 
+        <tr>
+            <td align="center">
+                <footer>
+                    <p>&copy; 2026 Chitkara University Accessible Portal. All rights reserved. | <a href="#accessibility_statement">Accessibility Statement</a></p>
+                </footer>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

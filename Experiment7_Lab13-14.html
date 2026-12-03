@@ -1,0 +1,140 @@
+<html>
+<head>
+    <title>Tech Internship & Career Portal</title>
+</head>
+<body>
+    <table border="1" width="100%" cellspacing="0" cellpadding="6">
+        <tr>
+            <td align="center">
+                <h2>GLOBAL TECH INTERNSHIP & CAREER APPLICATION PORTAL</h2>
+                <p><b>Summer 2026 Cohort</b> | Fill out all validated fields to submit your professional candidacy.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <form>
+                    <table width="100%" cellspacing="4" cellpadding="3">
+                      
+                        <tr>
+                            <td colspan="4"><h3>1. Candidate Professional Profile</h3></td>
+                        </tr>
+                        <tr>
+                            <td width="20%"><label for="fname">First Name:</label></td>
+                            <td width="30%"><input type="text" id="fname" name="fname" size="22" required minlength="2" maxlength="30" placeholder="Legal first name"></td>
+                            <td width="20%"><label for="lname">Last Name:</label></td>
+                            <td width="30%"><input type="text" id="lname" name="lname" size="22" maxlength="30" placeholder="Legal last name"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="pmail">Work Email:</label></td>
+                            <td><input type="email" id="pmail" name="pmail" size="22" required placeholder="name@company.com"></td>
+                            <td><label for="mobile">Contact No:</label></td>
+                            <td><input type="text" id="mobile" name="mobile" size="22" required pattern="[0-9]{10}" title="10-digit mobile number" placeholder="10 digits"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="passcode">Portal Password:</label></td>
+                            <td><input type="password" id="passcode" name="passcode" size="22" required minlength="8" placeholder="Min 8 chars"></td>
+                            <td><label for="dob">Date of Birth:</label></td>
+                            <td><input type="text" id="dob" name="dob" size="22" required value="DD/MM/YYYY"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Primary Role:</label></td>
+                            <td colspan="3">
+                                <input type="radio" id="r1" name="role" value="dev" required><label for="r1">Software Engineer</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="radio" id="r2" name="role" value="sec"><label for="r2">Cybersecurity Analyst</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="radio" id="r3" name="role" value="ai"><label for="r3">AI / ML Researcher</label>
+                            </td>
+                        </tr>
+
+                     
+                        <tr>
+                            <td colspan="4"><h3>2. Technical Stack & Experience</h3></td>
+                        </tr>
+                        <tr>
+                            <td><label for="experience">Experience Level:</label></td>
+                            <td colspan="3">
+                                <select id="experience" name="experience" required>
+                                    <option value="">-- Select Experience Band --</option>
+                                    <option value="fresher">Fresher / Undergraduate Student</option>
+                                    <option value="junior">1–2 Years Experience</option>
+                                    <option value="mid">3+ Years Professional Experience</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="github">Portfolio / GitHub:</label></td>
+                            <td><input type="text" id="github" name="github" size="22" required placeholder="https://github.com/username"></td>
+                            <td><label for="cgpa">Graduation CGPA:</label></td>
+                            <td><input type="number" id="cgpa" name="cgpa" min="5" max="10" step="0.1" required placeholder="e.g. 8.5"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Core Skills:</label></td>
+                            <td colspan="3">
+                                <input type="checkbox" id="s1" name="skill" value="c"><label for="s1">C / C++ Programming</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <input type="checkbox" id="s2" name="skill" value="html"><label for="s2">HTML5 & Web Architecture</label><br>
+                                <input type="checkbox" id="s3" name="skill" value="crypto"><label for="s3">Quantum Cryptography & Security</label>&nbsp;&nbsp;
+                                <input type="checkbox" id="s4" name="skill" value="linux"><label for="s4">Linux Administration</label>
+                            </td>
+                        </tr>
+
+                      
+                        <tr>
+                            <td colspan="4"><h3>3. Location & Availability</h3></td>
+                        </tr>
+                        <tr>
+                            <td><label for="address">Current Address:</label></td>
+                            <td colspan="3">
+                                <textarea id="address" name="address" rows="5" cols="55" required minlength="15" maxlength="200" placeholder="Enter street address, city, country..."></textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="postal">Postal Code:</label></td>
+                            <td><input type="text" id="postal" name="postal" size="22" required pattern="[0-9]{6}" title="6-digit postal code" placeholder="6 digits"></td>
+                            <td><label>Work Preference:</label></td>
+                            <td>
+                                <input type="radio" id="w1" name="workpref" value="remote" required><label for="w1">Remote</label>&nbsp;&nbsp;
+                                <input type="radio" id="w2" name="workpref" value="hybrid"><label for="w2">Hybrid</label>&nbsp;&nbsp;
+                                <input type="radio" id="w3" name="workpref" value="onsite"><label for="w3">On-site</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="notice">Notice Period:</label></td>
+                            <td colspan="3">
+                                <select id="notice" name="notice" required>
+                                    <option value="">-- Select Availability --</option>
+                                    <option value="immediate">Immediate Joiner</option>
+                                    <option value="15days">Within 15 Days</option>
+                                    <option value="30days">Within 30 Days</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                
+                        <tr>
+                            <td colspan="4"><h3>4. Certification & Submission</h3></td>
+                        </tr>
+                        <tr>
+                            <td colspan="4">
+                                <input type="checkbox" id="agree" name="agree" value="accepted" required>
+                                <label for="agree">I verify that all code repositories, personal credentials, and academic details provided are authentic and original.</label>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="appdate">Application Date:</label></td>
+                            <td><input type="text" id="appdate" name="appdate" size="22" required value="DD/MM/YYYY"></td>
+                            <td><label for="sign">Digital Signature:</label></td>
+                            <td><input type="text" id="sign" name="sign" size="22" required placeholder="Type full name"></td>
+                        </tr>
+                        <tr>
+                            <td colspan="4" align="center">
+                                <br>
+                                <button type="submit">Submit Application</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                                <button type="reset">Reset Form</button>
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

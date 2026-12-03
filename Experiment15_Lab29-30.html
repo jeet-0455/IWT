@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Responsive News Portal — Units &amp; Media Queries (Lab 29-30)</title>
+<style>
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body { font: 0.95rem/1.4 "Palatino Linotype", Palatino, serif; color: #292524; background: #f5f3ee; margin: 0; }
+header { background: #0f766e; color: #fff; padding: 1.5vh 2vw; border-bottom: 4px solid #134e4a; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.6rem; }
+h1 { margin: 0; font-size: 1.65rem; }
+.tagline, .badge, h2, .category, .meta, .unit, .bp, footer { font-family: Verdana, Geneva, sans-serif; }
+.tagline { margin: 0.2rem 0 0; font-size: 0.82rem; color: #ccfbf1; }
+.badge { background: #be123c; padding: 0.35em 0.8em; border-radius: 999px; font-size: 0.8rem; font-weight: bold; }
+.badge::after { content: "DESKTOP VIEW (> 992px)"; }
+main { width: 96vw; max-width: 1200px; margin: auto; padding: 1.2vh 0; }
+section { background: #fff; padding: 0.75rem 1rem; margin-bottom: 0.75rem; border: 1px solid #d6d3c8; border-left: 5px solid #0f766e; border-radius: 12px; }
+h2 { color: #0f766e; border-bottom: 2px dashed #0f766e; padding-bottom: 3px; margin: 0 0 0.6rem; font-size: 1.05rem; }
+h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+code { font-family: "Courier New", monospace; background: #ece8da; padding: 1px 4px; border-radius: 5px; font-size: 0.85em; font-weight: bold; }
+.news, .units, .bps { display: grid; gap: 0.7rem; }
+.news { grid-template-columns: 2fr 1fr 1fr; }
+.units { grid-template-columns: repeat(4, 1fr); }
+.bps { grid-template-columns: repeat(3, 1fr); }
+.story { background: #fcfbf8; border: 1px solid #e4e0d4; border-radius: 10px; padding: 0.7rem 0.85rem; display: flex; flex-direction: column; justify-content: space-between; }
+.lead { background: #f0fdfa; border-top: 4px solid #0f766e; }
+.category { font-size: 0.72rem; font-weight: bold; color: #0f766e; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.3rem; }
+.story p { margin: 0.25rem 0; font-size: 0.88rem; }
+.meta { font-size: 0.75rem; color: #57534e; margin-top: 0.4rem; padding-top: 0.3rem; border-top: 1px solid #d6d3c8; }
+.unit, .bp { background: #fcfbf8; border: 1px solid #e4e0d4; border-radius: 10px; padding: 0.6rem 0.75rem; font-size: 0.84rem; }
+.bp { border-top: 4px solid #4d7c0f; border-radius: 8px; }
+footer { text-align: center; padding: 0.45rem; color: #57534e; font-size: 0.8rem; }
+@media (max-width: 992px) {
+  html { font-size: 15px; }
+  .badge { background: #d97706; }
+  .badge::after { content: "TABLET VIEW (<= 992px)"; }
+  .news, .units { grid-template-columns: repeat(2, 1fr); }
+  .lead { grid-column: span 2; }
+}
+@media (max-width: 600px) {
+  html { font-size: 14px; }
+  .badge { background: #4d7c0f; }
+  .badge::after { content: "MOBILE VIEW (<= 600px)"; }
+  main { width: 94vw; }
+  .news, .units, .bps { grid-template-columns: 1fr; }
+  .lead { grid-column: auto; }
+}
+@page { size: A4 landscape; margin: 6mm; }
+@media print { * { print-color-adjust: exact; } body { background: #fff; } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>The Daily Chronicle — Responsive News Portal</h1>
+    <p class="tagline">Viewport Units, Relative Units, Breakpoints &amp; Media Queries | Jeet Arora | 2610990455 | G-16</p>
+  </div>
+  <div class="badge"></div>
+</header>
+<main>
+  <section>
+    <h2>1. Top Headlines (3-Column Desktop &rarr; 2-Column Tablet &rarr; 1-Column Mobile)</h2>
+    <div class="news">
+      <article class="story lead">
+        <div>
+          <div class="category">Lead Story • Technology</div>
+          <h3>Next-Generation Web Standards Prioritize Fluid Responsive Layouts</h3>
+          <p>Modern newsrooms combine CSS Grid, relative typography (<code>rem</code>/<code>em</code>), and media queries so readers get an effortless experience on a smartphone, a tablet, or a widescreen desktop monitor.</p>
+        </div>
+        <div class="meta">Updated 10 mins ago • Uses <code>grid-template-columns: 2fr 1fr 1fr</code> on desktop</div>
+      </article>
+      <article class="story">
+        <div>
+          <div class="category">Science &amp; AI</div>
+          <h3>Edge AI Models Run Locally in Browsers</h3>
+          <p>Lightweight neural networks now execute directly on client devices with low latency and improved privacy.</p>
+        </div>
+        <div class="meta">25 mins ago • <code>padding: 0.7rem</code></div>
+      </article>
+      <article class="story">
+        <div>
+          <div class="category">Campus Digest</div>
+          <h3>Annual Hackathon Opens Student Registrations</h3>
+          <p>First-year CSE teams prepare full-stack prototypes ahead of next month's inter-department showcase.</p>
+        </div>
+        <div class="meta">1 hour ago • <code>font-size: 0.88rem</code></div>
+      </article>
+    </div>
+  </section>
+  <section>
+    <h2>2. Viewport &amp; Relative Units Used in This Portal</h2>
+    <div class="units">
+      <div class="unit"><strong><code>vw</code> (Viewport Width):</strong> <code>main { width: 96vw; }</code> scales the container to 96% of any screen width.</div>
+      <div class="unit"><strong><code>vh</code> (Viewport Height):</strong> <code>header { padding: 1.5vh 2vw; }</code> scales banner spacing with screen height.</div>
+      <div class="unit"><strong><code>rem</code> (Root EM):</strong> Scales headings and cards from <code>html { font-size }</code> when breakpoints change.</div>
+      <div class="unit"><strong><code>em</code> &amp; <code>%</code>:</strong> Badge padding (<code>0.35em 0.8em</code>) scales with the element's own font size.</div>
+    </div>
+  </section>
+  <section>
+    <h2>3. Responsive Media Query Breakpoints (Resize Browser to Test Live)</h2>
+    <div class="bps">
+      <div class="bp"><strong>Desktop (Default &gt; 992px):</strong><br><code>html { font-size: 16px; }</code> — 3-column news layout, 4-column units bar, red badge.</div>
+      <div class="bp" style="border-top-color:#d97706"><strong>Tablet (<code>@media (max-width: 992px)</code>):</strong><br><code>html { font-size: 15px; }</code> — Lead story spans 2 columns; sub-stories sit 2 per row.</div>
+      <div class="bp" style="border-top-color:#0f766e"><strong>Mobile (<code>@media (max-width: 600px)</code>):</strong><br><code>html { font-size: 14px; }</code> — All grids collapse to a single <code>1fr</code> column.</div>
+    </div>
+  </section>
+</main>
+<footer>Lab 29–30 (Responsive Web Design) — Jeet Arora | Roll No: 2610990455 | Group: G-16</footer>
+</body>
+</html>
