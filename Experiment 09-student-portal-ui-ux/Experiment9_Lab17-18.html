@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UI/UX and Accessibility-Focused Student Portal adhering to Lab 17-18 guidelines.">
+    <title>Student Portal & Feedback Center | Lab 17-18</title>
+</head>
+<body>
+    <table border="1" width="100%" cellspacing="0" cellpadding="5">
+
+        <tr>
+            <td align="center">
+                <header>
+                    <h1>CAMPUS STUDENT PORTAL & FEEDBACK SYSTEM</h1>
+                    <p><b>UI/UX Principles, Keyboard-Friendly Navigation, and Accessible Form Controls</b></p>
+                </header>
+                <nav aria-label="Main Navigation">
+                    <p>
+                        <a href="#dashboard" accesskey="d">1. Dashboard</a> | 
+                        <a href="#portalform" accesskey="f">2. Service Portal</a> | 
+                        <a href="#feedback" accesskey="b">3. Feedback & UI/UX</a> | 
+                        <a href="#help" accesskey="h">4. Accessibility Help</a>
+                    </p>
+                </nav>
+            </td>
+        </tr>
+
+ 
+        <tr>
+            <td>
+                <main>
+            
+                    <section id="dashboard">
+                        <h2>1. Portal Overview & UI/UX Standards</h2>
+                        <p>This interface applies core UI/UX principles—consistency, intuitive visual hierarchy, clear call-to-action buttons, and meaningful labels—to ensure a seamless user journey for students and faculty members alike.</p>
+                    </section>
+
+                    <section id="portalform">
+                        <h2>2. Student Service & Request Form</h2>
+                        <form>
+                            <table width="100%" cellspacing="3" cellpadding="3" border="0">
+                                <tr>
+                                    <td width="22%"><label for="stuname">Full Name:</label></td>
+                                    <td width="28%"><input type="text" id="stuname" name="stuname" size="22" required placeholder="Enter full name"></td>
+                                    <td width="22%"><label for="stuemail">Campus Email:</label></td>
+                                    <td width="28%"><input type="email" id="stuemail" name="stuemail" size="22" required placeholder="name@college.edu"></td>
+                                </tr>
+                                <tr>
+                                    <td><label for="rollno">Enrollment ID:</label></td>
+                                    <td><input type="text" id="rollno" name="rollno" size="22" required placeholder="e.g. CUG2026XXX"></td>
+                                    <td><label for="service">Request Type:</label></td>
+                                    <td>
+                                        <select id="service" name="service" required>
+                                            <option value="">-- Select Service --</option>
+                                            <option value="idcard">ID Card Renewal</option>
+                                            <option value="transcript">Academic Transcript</option>
+                                            <option value="hostel">Hostel Maintenance</option>
+                                        </select>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label for="priority">Priority Level:</label></td>
+                                    <td colspan="3">
+                                        <input type="radio" id="p1" name="priority" value="low" required><label for="p1">Standard</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                        <input type="radio" id="p2" name="priority" value="med"><label for="p2">Moderate</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                        <input type="radio" id="p3" name="priority" value="high"><label for="p3">Urgent</label>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                    </section>
+
+                    <section id="feedback">
+                        <h2>3. User Feedback & Experience Log</h2>
+                        <form>
+                            <table width="100%" cellspacing="3" cellpadding="3" border="0">
+                                <tr>
+                                    <td width="22%"><label for="msg">Feedback / Issue:</label></td>
+                                    <td colspan="3">
+                                        <textarea id="msg" name="msg" rows="3" cols="55" required placeholder="Describe your portal experience or query clearly..."></textarea>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><label for="satisfaction">UX Rating:</label></td>
+                                    <td colspan="3">
+                                        <input type="checkbox" id="c1" name="rate" value="intuitive"><label for="c1">Interface is intuitive</label>&nbsp;&nbsp;&nbsp;&nbsp;
+                                        <input type="checkbox" id="c2" name="rate" value="accessible"><label for="c2">Keyboard accessible</label>
+                                    </td>
+                                </tr>
+                            </table>
+                        </form>
+                    </section>
+
+             
+                    <section id="help">
+                        <h2>4. Accessibility & UI Guidelines Summary</h2>
+                        <table width="100%" cellspacing="2" cellpadding="3" border="1">
+                            <tr>
+                                <th width="35%">Accessibility Feature</th>
+                                <th>Implementation Standard</th>
+                            </tr>
+                            <tr>
+                                <td align="center">Explicit Labels</td>
+                                <td>Every form control is paired with a matching <code>&lt;label for="..."&gt;</code> tag.</td>
+                            </tr>
+                            <tr>
+                                <td align="center">Keyboard Navigation</td>
+                                <td>Logical tab order and access keys allow complete navigation without a mouse.</td>
+                            </tr>
+                        </table>
+                    </section>
+
+                    <aside>
+                        <p><b>System Notice:</b> Feedback messages are processed instantly to maintain high responsiveness across university networks.</p>
+                    </aside>
+                </main>
+            </td>
+        </tr>
+
+  
+        <tr>
+            <td align="center">
+                <footer>
+                    <p>&copy; 2026 Chitkara University Student Portal. All rights reserved. | <a href="#privacy">Accessibility Statement</a></p>
+                </footer>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

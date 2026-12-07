@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Responsive Food Menu — CSS Flexbox (Lab 27-28)</title>
+<style>
+* { box-sizing: border-box; }
+body { font: 14px/1.35 Arial, sans-serif; color: #1e293b; background: #eef2f6; margin: 0; }
+header { background: #1d4e89; color: #fff; padding: 12px 19px; border-bottom: 4px solid #143660; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+h1 { margin: 0; font-size: 1.55rem; }
+.tagline { margin: 2px 0 0; font-style: italic; color: #dbeafe; }
+.nav { display: flex; gap: 8px; }
+.pill { background: #2563eb; padding: 4px 10px; border-radius: 4px; font-weight: bold; }
+main { max-width: 1200px; margin: auto; padding: 10px; }
+section { background: #fff; padding: 10px 14px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-top: 3px solid #1d4e89; border-radius: 6px; }
+h2 { color: #1d4e89; border-bottom: 2px solid #1d4e89; padding-bottom: 3px; margin: 0 0 8px; font-size: 1.08rem; }
+h3 { margin: 0 0 4px; }
+code { background: #e2e8f0; padding: 1px 4px; border-radius: 3px; font-weight: bold; }
+.row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: stretch; gap: 10px; }
+.card { flex: 1 1 210px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 6px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; }
+.card:hover { border-color: #1d4e89; background: #f0f7ff; }
+.top, .bottom { display: flex; justify-content: space-between; align-items: center; font-weight: bold; }
+.top { padding: 6px 10px; color: #fff; font-size: 0.78rem; }
+.body { padding: 8px 10px; flex-grow: 1; }
+.body p { margin: 3px 0 0; }
+.bottom { padding: 5px 10px; background: #e2e8f0; border-top: 1px solid #cbd5e1; }
+.box { flex: 1 1 180px; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #1d4e89; border-radius: 4px; padding: 7px 10px; }
+.wide { flex: 2 1 320px; background: #eff6ff; border-left-color: #2563eb; }
+.row p.box { margin: 0; flex-basis: 220px; }
+footer { text-align: center; padding: 7px; color: #475569; }
+@media (max-width: 600px) {
+  header, .row { flex-direction: column; }
+  .card, .box { flex-basis: auto; width: 100%; }
+}
+@page { size: A4 landscape; margin: 6mm; }
+@media print { * { print-color-adjust: exact; } body { background: #fff; } }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Campus Express Food Menu</h1>
+    <p class="tagline">Responsive Flexbox Catalogue — Jeet Arora | Roll No: 2610990455 | Group: G-16</p>
+  </div>
+  <div class="nav"><span class="pill">Starters</span><span class="pill">Main Course</span><span class="pill">Combos</span><span class="pill">Beverages</span></div>
+</header>
+<main>
+  <section>
+    <h2>1. Food Menu Catalogue (<code>display: flex</code>, <code>flex-wrap</code>, <code>justify-content</code> &amp; <code>gap</code>)</h2>
+    <div class="row">
+      <div class="card">
+        <div class="top" style="background:#1d4e89"><span>NORTH INDIAN</span><span>★ 4.8</span></div>
+        <div class="body"><h3>Paneer Tikka Platter</h3><p>Char-grilled cottage cheese cubes marinated in yogurt and spices with mint chutney.</p></div>
+        <div class="bottom"><span>₹180</span><code>flex: 1 1 210px</code></div>
+      </div>
+      <div class="card">
+        <div class="top" style="background:#0369a1"><span>ITALIAN</span><span>★ 4.6</span></div>
+        <div class="body"><h3>Margherita Flatbread</h3><p>Thin-crust baked base topped with fresh basil, mozzarella cheese, and plum tomato sauce.</p></div>
+        <div class="bottom"><span>₹220</span><code>align-items: stretch</code></div>
+      </div>
+      <div class="card">
+        <div class="top" style="background:#15803d"><span>HEALTHY BOWL</span><span>★ 4.7</span></div>
+        <div class="body"><h3>Quinoa &amp; Avocado Salad</h3><p>Roasted chickpeas, cherry tomatoes, cucumber, and lemon-herb olive oil dressing.</p></div>
+        <div class="bottom"><span>₹160</span><code>gap: 10px</code></div>
+      </div>
+      <div class="card" style="background:#fffbeb; border-color:#f59e0b">
+        <div class="top" style="background:#b45309"><span>CHEF SPECIAL</span><span>★ 4.9</span></div>
+        <div class="body"><h3>Classic Cold Brew &amp; Brownie</h3><p>18-hour steeped arabica coffee served chilled alongside a warm walnut fudge brownie.</p></div>
+        <div class="bottom"><span>₹150</span><code>flex-direction: column</code></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>2. Flex Sizing (<code>flex-grow</code>, <code>flex-shrink</code>, <code>flex-basis</code>) &amp; Direction</h2>
+    <div class="row">
+      <div class="box"><strong>Standard Item (<code>flex: 1 1 180px</code>)</strong><br>Starts at <code>180px</code> basis and takes 1 share of extra horizontal space.</div>
+      <div class="box wide"><strong>Featured Combo Banner (<code>flex: 2 1 320px</code>)</strong><br>Uses <code>flex-grow: 2</code> so it expands twice as wide as standard items on desktop, then wraps onto its own row on smaller screens.</div>
+      <div class="box"><strong>Side Item (<code>flex: 1 1 180px</code>)</strong><br>Shrinks proportionally (<code>flex-shrink: 1</code>) before wrapping to the next line.</div>
+    </div>
+  </section>
+  <section>
+    <h2>3. Flexbox Properties Demonstrated</h2>
+    <div class="row">
+      <p class="box"><strong><code>flex-direction</code>:</strong> Uses <code>row</code> for horizontal card grids/navbars and <code>column</code> inside cards and mobile views.</p>
+      <p class="box"><strong><code>justify-content</code> &amp; <code>align-items</code>:</strong> Distributes space along the main axis (<code>space-between</code>) and aligns the cross axis (<code>center</code> / <code>stretch</code>).</p>
+      <p class="box"><strong><code>flex-wrap</code> &amp; <code>gap</code>:</strong> <code>flex-wrap: wrap</code> lets cards drop onto new lines while <code>gap</code> adds uniform spacing.</p>
+      <p class="box"><strong><code>flex</code> Shorthand:</strong> Combines <code>flex-grow</code>, <code>flex-shrink</code>, and <code>flex-basis</code> for fluid card sizing.</p>
+    </div>
+  </section>
+</main>
+<footer>Lab 27–28 (CSS Flexbox) — Jeet Arora | Roll No: 2610990455 | Group: G-16</footer>
+</body>
+</html>
