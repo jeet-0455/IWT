@@ -1,0 +1,3 @@
+Aim: 
+Perform cross-browser testing across multiple browsers (Chrome, Firefox, Edge, Safari) to identify and 
+resolve layout, styling, and compatibility issues, and apply basic web performance optimization techniques.
