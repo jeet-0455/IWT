@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara Innovation Hub - CSS Transforms, Transitions & Animations</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: "Times New Roman", serif; }
+  body { padding: 15px; background: #fff; color: #111; }
+  .box { border: 1.5px solid #444; max-width: 850px; margin: auto; padding: 15px 19px; }
+
+  @keyframes slideFade {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulseBadge {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+  }
+  @keyframes spinGear {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  header { text-align: center; border-bottom: 1.5px solid #444; padding-bottom: 9px; margin-bottom: 11px; animation: slideFade 0.8s ease-out; }
+  header h1 { font-size: 20px; letter-spacing: 0.5px; }
+  header p { font-size: 13px; margin-top: 3.5px; color: #333; }
+  .gear { display: inline-block; animation: spinGear 6s linear infinite; color: #b30000; }
+
+  nav { display: flex; justify-content: center; gap: 15px; margin-bottom: 11px; }
+  nav a { text-decoration: none; color: #003366; font-weight: bold; font-size: 13px; padding: 3.5px 11px; border: 1px solid #999; transition: all 0.3s ease; }
+  nav a:hover { background: #003366; color: #fff; transform: translateY(-2px); }
+
+  h2 { font-size: 15.5px; margin: 11px 0 7px; border-bottom: 1px solid #ccc; padding-bottom: 2.5px; }
+
+  .showcase { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 11px; text-align: center; }
+  .t-box { border: 1px solid #777; padding: 11px 7px; font-size: 12.5px; background: #fafafa; transition: transform 0.35s ease, background 0.35s ease; }
+  .t-scale:hover { transform: scale(1.05); background: #eef6ff; }
+  .t-rotate:hover { transform: rotate(3deg); background: #fff4e6; }
+  .t-skew:hover { transform: skewX(-6deg); background: #f0fff4; }
+  .t-move:hover { transform: translateY(-4px); background: #fdf2f2; }
+  .t-box strong { display: block; font-size: 13.5px; margin-bottom: 3.5px; color: #003366; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin-bottom: 11px; }
+  .card { border: 1px solid #888; padding: 9px 11px; font-size: 13px; line-height: 1.38; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 4px 8px rgba(0,0,0,0.12); border-color: #003366; }
+  .card h3 { font-size: 14px; margin-bottom: 3.5px; }
+  .live { display: inline-block; background: #b30000; color: #fff; font-size: 10px; padding: 1px 5px; margin-left: 5px; animation: pulseBadge 1.5s infinite; }
+
+  .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 11px; }
+  .img-card { border: 1px solid #888; overflow: hidden; text-align: center; font-size: 12.5px; }
+  .banner { height: 58px; display: flex; align-items: center; justify-content: center; font-weight: bold; color: #fff; transition: transform 0.4s ease; }
+  .img-card:hover .banner { transform: scale(1.1); }
+  .b1 { background: #003366; }
+  .b2 { background: #b30000; }
+  .b3 { background: #1e5631; }
+  .img-card p { padding: 6px; background: #fff; }
+
+  .btns { text-align: center; margin-top: 9px; }
+  button { padding: 5.5px 15px; font-size: 13px; cursor: pointer; border: 1px solid #444; background: #eee; margin: 0 5.5px; transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease; }
+  button:hover { background: #003366; color: #fff; transform: scale(1.04); }
+
+  footer { text-align: center; font-size: 12.5px; margin-top: 13px; padding-top: 9px; border-top: 1px solid #ccc; }
+
+  @media print {
+    @page { margin: 0.32in; }
+    body { padding: 0; zoom: 1.28; }
+  }
+  @media (max-width: 650px) { .showcase, .grid, .gallery { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="box">
+  <header>
+    <h1><span class="gear">⚙</span> CHITKARA INNOVATION &amp; DESIGN LAB (CSE)</h1>
+    <p>Interactive Interface Demonstrating CSS Transforms, Transitions &amp; Keyframe Animations</p>
+  </header>
+
+  <nav>
+    <a href="#transforms">2D Transforms</a>
+    <a href="#projects">Animated Cards</a>
+    <a href="#gallery">Hover Zoom</a>
+    <a href="#actions">Transitions</a>
+  </nav>
+
+  <section id="transforms">
+    <h2>1. CSS 2D Transform Showcase (Hover Elements)</h2>
+    <div class="showcase">
+      <div class="t-box t-scale"><strong>Scale (1.05x)</strong>Smoothly enlarges card size on pointer hover.</div>
+      <div class="t-box t-rotate"><strong>Rotate (3deg)</strong>Tilts the container slightly around its center.</div>
+      <div class="t-box t-skew"><strong>Skew (-6deg)</strong>Slants the box along the horizontal X-axis.</div>
+      <div class="t-box t-move"><strong>TranslateY (-4px)</strong>Lifts the card upward with smooth timing.</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>2. Student Research &amp; Keyframe Animations</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AI Campus Assistant <span class="live">LIVE</span></h3>
+        <p>Uses keyframe pulse animation on status badge and smooth vertical lift transition on card hover.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Attendance System</h3>
+        <p>Built with semantic HTML5 and hardware-accelerated CSS3 transform properties for fast rendering.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive UI Kit</h3>
+        <p>Lightweight component library featuring smooth color transitions and accessible focus states.</p>
+      </div>
+      <div class="card">
+        <h3>Web Performance Monitor</h3>
+        <p>Tracks frame rates and optimizes CSS animations without triggering costly layout reflows.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>3. Image &amp; Media Frame Zoom Transitions</h2>
+    <div class="gallery">
+      <div class="img-card"><div class="banner b1">UI/UX LAB</div><p>Scale zoom inside overflow-hidden frame</p></div>
+      <div class="img-card"><div class="banner b2">IOT STUDIO</div><p>Smooth 0.4s ease transition effect</p></div>
+      <div class="img-card"><div class="banner b3">CLOUD DESK</div><p>Interactive card caption alignment</p></div>
+    </div>
+  </section>
+
+  <section id="actions">
+    <h2>4. Interactive Transition Controls</h2>
+    <div class="btns">
+      <button type="button">Explore Projects</button>
+      <button type="button">Download Brochure</button>
+      <button type="button">Register Team</button>
+    </div>
+  </section>
+
+  <footer>© CHITKARA UNIVERSITY CSE DEPARTMENT. All rights reserved.</footer>
+</div>
+</body>
+</html>

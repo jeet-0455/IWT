@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chitkara Student Portal - Bootstrap Components</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  body { font-family: "Times New Roman", serif; padding: 14px; background: #fff; color: #111; }
+  .outer-box { border: 1.5px solid #444; max-width: 850px; margin: auto; padding: 15px 19px; }
+  .sec-title { font-size: 15.5px; font-weight: bold; border-bottom: 1px solid #ccc; padding-bottom: 3.5px; margin: 12px 0 8px; }
+  @media print {
+    @page { margin: 0.32in; }
+    body { padding: 0; zoom: 1.30; }
+    .navbar-collapse { display: flex !important; flex-basis: auto; }
+    .navbar-nav { flex-direction: row !important; gap: 14px; }
+    .navbar-toggler { display: none !important; }
+    .col-md-4 { width: 33.333% !important; flex: 0 0 33.333% !important; }
+    .col-md-6 { width: 50% !important; flex: 0 0 50% !important; }
+  }
+</style>
+</head>
+<body>
+<div class="outer-box">
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark px-3 py-2 mb-2 rounded-1">
+    <a class="navbar-brand fw-bold fs-6 mb-0" href="#">CHITKARA STUDENT PORTAL</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav small">
+        <li class="nav-item"><a class="nav-link active py-0" href="#overview">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link py-0" href="#courses">Courses</a></li>
+        <li class="nav-item"><a class="nav-link py-0" href="#grievance">Helpdesk</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="overview">
+    <div class="sec-title">1. Academic Summary Cards</div>
+    <div class="row g-2 mb-2">
+      <div class="col-12 col-md-4">
+        <div class="card border-secondary h-100">
+          <div class="card-body p-2">
+            <h6 class="card-title fw-bold text-primary mb-1">Attendance Record</h6>
+            <p class="card-text small mb-2">Current Semester Aggregate: <strong>91.4%</strong> across 5 subjects.</p>
+            <a href="#" class="btn btn-outline-primary btn-sm py-0 px-2">View Logs</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="card border-secondary h-100">
+          <div class="card-body p-2">
+            <h6 class="card-title fw-bold text-danger mb-1">Internal Assessments</h6>
+            <p class="card-text small mb-2">CAT-1 &amp; CAT-2 completed. Next evaluation scheduled next week.</p>
+            <a href="#" class="btn btn-outline-danger btn-sm py-0 px-2">Check Marks</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="card border-secondary h-100">
+          <div class="card-body p-2">
+            <h6 class="card-title fw-bold text-success mb-1">Library &amp; Dues</h6>
+            <p class="card-text small mb-2">2 Books issued. Zero pending academic or hostel fee dues.</p>
+            <a href="#" class="btn btn-outline-success btn-sm py-0 px-2">Account Info</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="sec-title">2. Enrolled Semester Subjects</div>
+    <div class="row g-2 mb-2">
+      <div class="col-12 col-md-6">
+        <div class="card bg-light border-secondary">
+          <div class="card-body p-2 d-flex justify-content-between align-items-center">
+            <div>
+              <strong class="small d-block">26CSE0106 - Intro to Web Technologies</strong>
+              <span class="small text-muted">Faculty: Dr. Kamal | Credits: 4</span>
+            </div>
+            <span class="badge bg-primary">Active</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="card bg-light border-secondary">
+          <div class="card-body p-2 d-flex justify-content-between align-items-center">
+            <div>
+              <strong class="small d-block">26CSE0102 - Problem Solving using C</strong>
+              <span class="small text-muted">Faculty: Harish Kumar | Credits: 4</span>
+            </div>
+            <span class="badge bg-success">Lab Ready</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="grievance">
+    <div class="sec-title">3. Student Query &amp; Leave Request Form</div>
+    <form class="row g-2 small">
+      <div class="col-12 col-md-6">
+        <label class="form-label mb-0 fw-bold">Student Name &amp; Roll No:</label>
+        <input type="text" class="form-control form-control-sm border-secondary" placeholder="e.g. Jeet Arora - 2610990455">
+      </div>
+      <div class="col-12 col-md-6">
+        <label class="form-label mb-0 fw-bold">Request Category:</label>
+        <select class="form-select form-select-sm border-secondary">
+          <option selected>Duty Leave / Event Participation</option>
+          <option>Lab Record Verification</option>
+          <option>Timetable / Batch Query</option>
+        </select>
+      </div>
+      <div class="col-12">
+        <label class="form-label mb-0 fw-bold">Brief Description:</label>
+        <textarea class="form-control form-control-sm border-secondary" rows="2" placeholder="Enter supporting details for mentor approval..."></textarea>
+      </div>
+      <div class="col-12 text-center mt-2">
+        <button type="submit" class="btn btn-dark btn-sm px-3 me-1">Submit Request</button>
+        <button type="reset" class="btn btn-outline-secondary btn-sm px-3">Clear Form</button>
+      </div>
+    </form>
+  </section>
+
+  <footer class="text-center small text-muted border-top mt-3 pt-2">
+    © CHITKARA UNIVERSITY STUDENT PORTAL (CSE). Built with Bootstrap 5 Components.
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
